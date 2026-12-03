@@ -13,15 +13,12 @@
 
 I am a bachelor's student in Computer Science and Engineering passionate about using technology to solve real-world problems. Highly motivated and proactive, I enjoy turning what I learn in class into practical projects with concrete impact. I am particularly interested in cybersecurity, machine learning, and robotics, and I am eager to keep exploring how these fields can be applied in both academic and professional projects.
 
-- 🔭 Currently building **[Nome do Projeto]**, a [breve descrição do que faz].
 - 🛠️ University and personal projects in **C, C++, Python, Next, Express, TypeScript, Java and Prolog**
-- 🧠 Currently learning more about **systems, algorithms and technical product**
-- 📈 Also interested in **finance, investment research and market analysis**
+- 🧠 Currently learning more about **algorithms analysis**
 - 🌐 Linkedin: [LinkedIn](www.linkedin.com/in/margarida-nunes-0493192a4)
 - 📫 Reach me at [Email](mifnunes2007@gmail.com)
 
 <br>
-
 
 ### Languages and Tools:
 <p align="left">
