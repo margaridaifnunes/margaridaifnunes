@@ -15,8 +15,8 @@ I am a bachelor's student in Computer Science and Engineering passionate about u
 
 - 🛠️ University and personal projects in **C, C++, Python, TypeScript, CSS, Java and Prolog**
 - 🧠 Currently learning more about **algorithms analysis**
-- 🌐 Linkedin: [LinkedIn](www.linkedin.com/in/margarida-nunes-0493192a4)
-- 📫 Reach me at [Email](mifnunes2007@gmail.com)
+- 🌐 LinkedIn: [LinkedIn](https://www.linkedin.com/in/margarida-nunes-0493192a4/)
+- 📫 Reach me at [Email](mailito:mifnunes2007@gmail.com)
 
 <br>
 
